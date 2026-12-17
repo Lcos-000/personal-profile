@@ -16,6 +16,10 @@ OSPP任务详情：
 
 /home/endpca/OSPP/我的信息.md
 
+配色与风格参考：
+
+/home/endpca/OSPP/peise.docx
+
 请你根据项目要求还有项目源码，依照申请书示例，和别的六个参考，作出一个精美的pdf
 
 
